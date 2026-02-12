@@ -1,0 +1,4 @@
+youtube-transcript-api
+transformers
+accelerate
+sentencepiece
